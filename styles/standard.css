@@ -1,0 +1,79 @@
+/* This class connects your HTML to the font */
+.material-symbols-rounded {
+  font-family: "Material Symbols Rounded";
+  font-weight: normal;
+  font-style: normal;
+  font-size: 20px;
+  height: 20px; /* Default size */
+  display: inline-block;
+  line-height: 1;
+  text-transform: none;
+  letter-spacing: normal;
+  word-wrap: normal;
+  white-space: nowrap;
+  direction: ltr;
+  color: rgb(0, 0, 0);
+  border: none;
+  background: none;
+  cursor: pointer;
+  /* Keeps icons sharp in the browser */
+  -webkit-font-smoothing: antialiased;
+}
+
+:root {
+  /* Colors */
+  --primary-color: #e76c1f;
+  --secondary-color: #fdeadc;
+  --highlights-color: #facaac;
+  --spacegray-color: #363534;
+  --white-color: #ffffff;
+
+  /* Fonts */
+  --main-font: "Palanquin", sans-serif;
+  --bold-font: "Palanquin Dark", sans-serif;
+
+  --font-h1: 48px;
+  --font-h2: 40px;
+  --font-h3: 24px;
+  --font-h4: 20px;
+  --font-h5: 18px;
+  --font-span-small: 16px;
+  --font-span-big: 18px;
+
+  --text-color-creamyorange: #fdeadc;
+
+  /* Content width */
+  --section-width: 1440px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0; /* Optional: Removes default browser spacing */
+}
+
+body {
+  line-height: 1.5; /* Improves text readability */
+  -webkit-font-smoothing: antialiased; /* Improves font rendering on Mac */
+  font-family: var(--main-font);
+  /* overflow-x: hidden; */
+}
+
+header {
+  background-color: var(--primary-color);
+  height: 84px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 40px 0 40px;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: center;
+  position: relative;
+}
