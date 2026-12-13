@@ -1,0 +1,11 @@
+body {
+  background-color: #7bb6ff;
+}
+
+.container {
+  min-height: 100vh;
+  background-color: #7bb6ff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
