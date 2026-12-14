@@ -52,8 +52,18 @@
           </div>
 
           <div class="question-footer">
-            <span> <b>1</b> von <b id="all-questions">5</b> Fragen </span>
-            <button class="btn-solid theme-primary">Nächste Frage</button>
+            <span>
+              <b id="number-current-question">1</b> von
+              <b id="all-questions">5</b> Fragen
+            </span>
+            <button
+              class="btn-solid theme-primary"
+              id="next-button"
+              disabled
+              onclick="nextQuestion()"
+            >
+              Nächste Frage
+            </button>
           </div>
         </div>
       </section>

@@ -78,11 +78,33 @@ function answer(selection) {
   let question = questions[currentQuestion];
   let selectedQuestionNumber = selection.slice(-1);
 
+  let idOfRightAnswer = `answer_${question["right_answer"]}`;
+
   if (selectedQuestionNumber == question["right_answer"]) {
     console.log("Richtige Antwort");
     document.getElementById(selection).parentNode.classList.add("bg-success");
   } else {
     console.log("Falsche Antwort");
     document.getElementById(selection).parentNode.classList.add("bg-danger");
+    document
+      .getElementById(idOfRightAnswer)
+      .parentNode.classList.add("bg-success");
   }
+
+  document.getElementById("next-button").disabled = false;
+}
+
+function nextQuestion() {
+  let currentQuestionNumber = document.getElementById(
+    "number-current-question",
+  );
+  currentQuestion++;
+  showQuestion();
+
+  for (let i = 1; i <= 4; i++) {
+    document
+      .getElementById(`answer_${i}`)
+      .parentNode.classList.remove("bg-success", "bg-danger");
+  }
+  currentQuestionNumber.innerHTML = currentQuestion + 1;
 }
