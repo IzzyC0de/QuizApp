@@ -21,9 +21,8 @@
       integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+"
       crossorigin="anonymous"
     ></script>
-
   </head>
-  <body>
+  <body onload="init()">
     <nav class="navbar navbar-light bg-light">
       <div class="container-fluid">
         <span class="navbar-brand mb-0 h1">QuizApp</span>
@@ -31,15 +30,31 @@
     </nav>
 
     <div class="container">
-      <section class="card" style="max-width: 320px">
-        <img src="..." class="card-img-top" alt="..." />
+      <section class="card quiz-card">
+        <img src="./assets/img/quizapp_image.png" class="card-img-top" />
         <div class="card-body">
-          <h4 class="card-title">Card title</h4>
-          <p class="card-text">
-            Some quick example text to build on the card title and make up the
-            bulk of the card’s content.
-          </p>
-          <a href="#" class="btn-solid theme-primary">Go somewhere</a>
+          <h4 class="card-title" id="question_text">Card title</h4>
+
+          <div class="card quiz-answer-card mb-2" onclick="answer('answer_1')">
+            <div class="card-body" id="answer_1">Antwort</div>
+          </div>
+
+          <div class="card quiz-answer-card mb-2" onclick="answer('answer_2')">
+            <div class="card-body" id="answer_2">Antwort</div>
+          </div>
+
+          <div class="card quiz-answer-card mb-2" onclick="answer('answer_3')">
+            <div class="card-body" id="answer_3">Antwort</div>
+          </div>
+
+          <div class="card quiz-answer-card mb-2" onclick="answer('answer_4')">
+            <div class="card-body" id="answer_4">Antwort</div>
+          </div>
+
+          <div class="question-footer">
+            <span> <b>1</b> von <b id="all-questions">5</b> Fragen </span>
+            <button class="btn-solid theme-primary">Nächste Frage</button>
+          </div>
         </div>
       </section>
     </div>

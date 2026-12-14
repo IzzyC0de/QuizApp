@@ -9,3 +9,20 @@ body {
   justify-content: center;
   align-items: center;
 }
+
+.question-footer {
+  border-top: 1px solid rgb(255, 255, 255);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 8px;
+}
+
+.quiz-card {
+  width: 30rem;
+}
+
+.quiz-answer-card:hover {
+  cursor: pointer;
+  background-color: #aee8ff0d;
+}
