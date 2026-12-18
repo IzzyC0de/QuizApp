@@ -24,5 +24,24 @@ body {
 
 .quiz-answer-card:hover {
   cursor: pointer;
-  background-color: #aee8ff0d;
+  filter: brightness(0.9);
+}
+
+.width-100{
+  width: 100%;
+}
+
+.text-center{
+  text-align: center;
+}
+
+.finalHeadline{
+  font-size: 38px;
+  margin-bottom: 32px;
+}
+
+.buttonRow{
+  display: flex;
+  justify-content: center;
+  margin-top: 24px;
 }
