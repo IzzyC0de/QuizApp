@@ -112,7 +112,7 @@ function answer(selection) {
   let question = questions[currentQuestion];
   let selectedQuestionNumber = selection.slice(-1);
   let idOfRightAnswer = `answer_${question["right_answer"]}`;
-  if (rightAnswerSelected(selectedQuestionNumber)) {
+  if (rightAnswerSelected(selectedQuestionNumber, question)) {
     AUDIO_SUCCESS.play();
     console.log("Richtige Antwort");
     document.getElementById(selection).parentNode.classList.add("bg-success");
@@ -128,7 +128,7 @@ function answer(selection) {
   document.getElementById("next-button").disabled = false;
 }
 
-function rightAnswerSelected(selectedQuestionNumber) {
+function rightAnswerSelected(selectedQuestionNumber, question) {
   return selectedQuestionNumber == question["right_answer"];
 }
 
